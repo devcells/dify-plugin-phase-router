@@ -2,7 +2,7 @@ provider: phase_router
 label:
   en_US: Phase Router
 description:
-  en_US: About 370 models through one OpenAI-compatible API; `auto` picks the cheapest model that can do the task.
+  en_US: 350+ models through one OpenAI-compatible API; `auto` picks the cheapest model that can do the task.
 icon_small:
   en_US: icon.svg
 icon_large:
